@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tic-Tac-Toe Game</title>
+    <meta charset = "UTF-8">
+    <link rel = "stylesheet" href = "ticStyle.css">
+</head>
+<body>
+    <h1>Tic-Tac-Toe!!</h1>
+    <div id = "playerTracker">Player A, it is your turn</div>
+    <div id = "clearGrid">Click to restart</div>
+    <div id = "scoreTrackers">
+        <div class = "scoreDiv" id = "PlayerA">Player A:</div>
+        <div class = "scoreDiv" id = "playerB">Player B:</div>
+        <div class = "scoreDiv" id = "playerAWins"></div>
+        <div class = "scoreDiv" id = "playerBWins"></div>
+        <button id = "scoreReset">Click to Reset the Scores</button>
+    </div>
+    <div id = "tttGrid">
+        <div class = "box" id = "box1"></div>
+        <div class = "box" id = "box2"></div>
+        <div class = "box" id = "box3"></div>
+        <div class = "box" id = "box4"></div>
+        <div class = "box" id = "box5"></div>
+        <div class = "box" id = "box6"></div>
+        <div class = "box" id = "box7"></div>
+        <div class = "box" id = "box8"></div>
+        <div class = "box" id = "box9"></div>
+    </div>
+    <div id = "gameMessages"></div>
+    <div id = "gameOver"></div>
+</body>
+<script src = "ticScript.js"></script>
+</html>
